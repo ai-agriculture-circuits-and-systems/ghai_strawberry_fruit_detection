@@ -1,0 +1,48 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 5349131984,
+      "width": 1920,
+      "height": 1080,
+      "file_name": "axisag_2023_04_30_12_24_51_370196_events_036c6da_oak1_rgb_14709.jpg",
+      "size": 977966,
+      "format": "JPEG",
+      "url": "",
+      "hash": "866ab265dad7c4d6a1182f2d64e5f323",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1891038984,
+      "image_id": 5349131984,
+      "category_id": 5652102984,
+      "segmentation": [],
+      "area": 2073600,
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 5652102984,
+      "name": "strawberry",
+      "supercategory": "strawberry"
+    }
+  ]
+}
